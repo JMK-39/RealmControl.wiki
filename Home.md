@@ -6,7 +6,7 @@ Realm Control provides visual administration for world blocks, structure and bio
 
 Build all three supported versions with `gradlew buildAll` using Java 17 / 21 / 25 toolchains for Forge 1.20.1 / NeoForge 1.21.1 / NeoForge 26.1.2. Release names are `realmcontrol-<loader>-<minecraft>-<version>.jar`. The 26.1.2 node is enabled and requires its matching KineticCore build. See migration validation in the local project's `docs/multiversion-migration-report.md`; this migration branch has not yet been published.
 
-This local Wiki draft is pending publication. English and Chinese topics are separate pages, following KineticCore's Wiki layout.
+English and Chinese topics are separate pages, following KineticCore's Wiki layout.
 
 ### Tutorial topics
 
@@ -31,9 +31,9 @@ This local Wiki draft is pending publication. English and Chinese topics are sep
 
 Realm Control 提供世界方块、结构与群系生成、信标区域和传送授权的可视化管理。可用于调整整合包的后续地形、配置信标设施，以及向玩家发放有限的传送权限。
 
-使用 `gradlew buildAll` 一次构建两个受支持版本，产物名为 `realmcontrol-<loader>-<minecraft>-<version>.jar`。26.1.2 节点已预留，需匹配核心产物和代码移植完成后才会启用。详见本地项目的 `docs/multiversion-migration-report.md` 迁移验收记录；该迁移分支尚未发布。
+使用 `gradlew buildAll` 一次构建三个受支持版本：Forge 1.20.1、NeoForge 1.21.1 和 NeoForge 26.1.2，分别使用 Java 17 / 21 / 25 工具链。产物名为 `realmcontrol-<loader>-<minecraft>-<version>.jar`。26.1.2 节点已启用，需使用与该节点匹配的 KineticCore 产物。详见本地项目的 `docs/multiversion-migration-report.md` 迁移验收记录；该迁移分支尚未发布。
 
-这是待上线的本地 Wiki 草稿。按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
+按照 KineticCore Wiki 的格式，中英文主题分别保存在独立页面中。
 
 ### 教程主题
 
