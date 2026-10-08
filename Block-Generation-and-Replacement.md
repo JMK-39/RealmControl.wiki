@@ -13,3 +13,5 @@ The World Blocks module has dedicated editors for generation bans, fixed replace
 For example, a weighted rule can replace a source with stone and deepslate at weights 3 and 1. Among successful replacements, their shares are 75% and 25%; these shares do not replace the rule's own replacement-chance setting.
 
 Saved block rules affect subsequent generation. Existing terrain is handled only by the separate loaded-chunk replacement feature described below.
+
+The block browsers and replacement-rule rows use checker-backed previews with complete icons. Cells keep a gap; clicking that gap does not select a block. Fewer columns fit in narrow panels, while the search, rule expansion, weight and replacement-chance controls retain their positions.
