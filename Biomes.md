@@ -4,6 +4,8 @@
 
 The biome editor supports replacing a biome, replacing biomes matched by a tag, removing matching climate entries, and restricting a rule to one dimension or all dimensions.
 
+**Back** sits at the top left of both the biome list and individual rule editor. The rule list and dimension/source/target fields keep their existing positions; header titles leave room for navigation.
+
 - A source can be a biome ID or `#biome_tag`; a replacement uses a target biome ID.
 - Rules can target a specific dimension, or `*` for all dimensions.
 - Removal excludes the matching entries from biome selection rather than turning existing terrain into empty space.

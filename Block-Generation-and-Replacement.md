@@ -4,6 +4,8 @@
 
 The World Blocks module has dedicated editors for generation bans, fixed replacement, and weighted replacement.
 
+Use **Back** at the top left of these editors, or **Close** in the same position when a replacement editor was opened without a parent page. Searches share the header with navigation; block grids, rule lists, weights and replacement-chance fields keep their existing layout. Long labels and status text stay within their own space.
+
 - **Generation bans:** select exact blocks or create block-tag/mod rules to exclude matching blocks during generation.
 - **Fixed replacement:** select one or more source blocks, click Done, and choose the final target block.
 - **Weighted replacement:** select a source and several targets, then assign each target a positive weight. A target's share is its weight divided by the total.

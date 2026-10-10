@@ -4,6 +4,8 @@
 
 The structure editor reads the active server registry and shows the generation parameters available for each structure.
 
+**Back** sits at the top left of both the structure list and individual rule editor. Rule lists and editing fields keep their existing positions; long header titles scroll in the space beside the controls.
+
 - Disable an individual structure or change its weight within a structure set.
 - Change generation frequency and salt.
 - For random-spread placement, adjust spacing, separation, and linear/triangular spread type.
