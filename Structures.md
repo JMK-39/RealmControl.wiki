@@ -19,11 +19,25 @@ Placement settings belong to a **shared StructureSet**. Editing or restoring the
 
 ## Preview and edit a draft
 
-**In-game demo**
+### See a published courtyard generate in fresh terrain
 
-Mark your build with the Structure Controller, then open its draft with `/kt structure`. Double-click an entity in the 3D preview to open its inspector. Use **Test Place** to check the draft in the world before publishing.
+Open the generation rules for a published structure and check which biomes can generate it. This courtyard measures 23 × 8 × 19 blocks. In a fresh Overworld, Minecraft’s terrain generator produced it in a plains biome under those rules.
 
-![Captured steps for marking a build, opening its 3D draft, and inspecting an entity](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/showcase-20261126/en/realm-structure-editor.gif)
+![Continuous Minecraft recording opening a published courtyard’s generation rules and flying around the courtyard that generated in new plains terrain](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/generation-en.gif)
+
+#### Courtyard generation walkthrough
+
+https://github.com/user-attachments/assets/130fff21-a5c2-4949-9ac9-6ccf2e01b1a7
+
+### Pick and edit an entity in a 3D structure draft
+
+Drag to turn the courtyard and scroll closer. Click the armor stand in the model to open its properties, enter a new name and save it to the structure draft.
+
+![Continuous gameplay rotating a courtyard, selecting an armor stand in 3D and saving its new name](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/en.gif)
+
+#### Narrated walkthrough
+
+https://github.com/user-attachments/assets/74912d45-3422-4efa-942e-dcf60731ad49
 
 Use `/kt structure wand` to get the **Structure Controller** and mark the A and B corners of a build. Open the editor with `/kt structure`. Both commands require permission level 2. The outline previews the next click in the active mode, including the target selected with **Shift**. Cut-out boxes have separate outlines. The panel shows the current mode, dimensions, tier, and cut-out count.
 
