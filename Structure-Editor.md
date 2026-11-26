@@ -14,9 +14,10 @@ Use the in-game editor to capture a build as a draft, inspect it in 3D, and publ
 
 Open the courtyard draft, click a stone brick in the 3D view and replace it with a gold block. The recording follows the same block through saving and placement in the world.
 
-![Actual Minecraft gameplay selecting a stone brick in the 3D editor, changing its block state and placing the edited courtyard](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/existing-layout-en.gif)
+![Actual Minecraft gameplay selecting a stone brick in the 3D editor, changing its block state and placing the edited courtyard](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-direct-edit/en.gif)
 
-[Watch with Mandarin narration](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/existing-layout-zh.mp4) · [Mandarin subtitles (SRT)](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/existing-layout-zh.srt)
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-direct-edit/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-direct-edit/en.srt)
+
 
 ## Place the building now
 
@@ -48,7 +49,7 @@ RealmControl 26.11.26 extends the mega footprint limit to **4,096 × 4,096 block
 1. Open **Generation** and select eligible biomes. Set generation frequency, placement spacing, and the height mode. **Surface** follows terrain height with the selected embedding and offset. **Fixed height** uses the chosen Y coordinate for the bottom.
 2. Choose spacing greater than **Separation**. The minimum separation for a mega structure is the longer horizontal side divided by 16, rounded up. A full-size 4,096-block side requires at least **256 chunks** of separation. The editor shows the required minimum, which keeps neighboring copies from overlapping.
 3. Choose a foundation mode. **Fill below, clear above** fills gaps below the structure and clears terrain above it. **Fill below only** leaves terrain above it. Choose the foundation block and use cut-outs where you want natural terrain to remain.
-4. Choose the **KineticCore data pack realmcontrol** publishing target and click **Publish**. Single-player worlds can use **Publish & Rejoin**. Restart a dedicated server after publishing so it loads the data pack. Update both mods together on the host and connecting clients. RealmControl 26.11.26.1 requires KineticCore 26.11.26.1 or newer on all three platforms.
+4. Choose the **KineticCore data pack realmcontrol** publishing target and click **Publish**. Single-player worlds can use **Publish & Rejoin**. Restart a dedicated server after publishing so it loads the data pack. Update both mods together on the host and connecting clients. RealmControl 26.11.26 requires KineticCore 26.11.26 or newer on all three platforms.
 5. Explore new chunks in an eligible biome or use `/locate structure <structure_id>`. Minecraft places the structure as its chunks generate. Areas outside your loaded chunks can fill in later as you approach them. Existing chunks keep the terrain they already generated.
 
 ## Generation time in a test world

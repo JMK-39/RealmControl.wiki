@@ -1,0 +1,27 @@
+1
+00:00:00,412 --> 00:00:02,452
+This courtyard is saved as a draft.
+
+2
+00:00:05,308 --> 00:00:08,868
+Open the editor and zoom in on the stone pillar.
+
+3
+00:00:08,963 --> 00:00:12,443
+Click the top block to see its exact state.
+
+4
+00:00:12,538 --> 00:00:16,348
+Search for gold in the block picker. Choose the gold block.
+
+5
+00:00:17,125 --> 00:00:20,195
+Save the draft and check the change in the preview.
+
+6
+00:00:23,317 --> 00:00:25,457
+Place it at the original coordinates.
+
+7
+00:00:29,288 --> 00:00:31,978
+The same pillar now has a gold cap in the world.

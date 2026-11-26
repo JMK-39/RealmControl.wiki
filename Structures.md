@@ -25,21 +25,18 @@ For capture limits, publication, and how to inspect a mega structure in new terr
 
 Open the generation rules for a published structure and check which biomes can generate it. This courtyard measures 23 × 8 × 19 blocks. In a fresh Overworld, Minecraft’s terrain generator produced it in a plains biome under those rules.
 
-![Continuous Minecraft recording opening a published courtyard’s generation rules and flying around the courtyard that generated in new plains terrain](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/generation-en.gif)
+![Continuous Minecraft recording opening a published courtyard’s generation rules and flying around the courtyard that generated in new plains terrain](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-generation/en.gif)
 
-#### Courtyard generation walkthrough
-
-https://github.com/user-attachments/assets/130fff21-a5c2-4949-9ac9-6ccf2e01b1a7
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-generation/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-generation/en.srt)
 
 ### Pick and edit an entity in a 3D structure draft
 
 Drag to turn the courtyard and scroll closer. Click the armor stand in the model to open its properties, enter a new name and save it to the structure draft.
 
-![Continuous gameplay rotating a courtyard, selecting an armor stand in 3D and saving its new name](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/tutorials-20261126/en.gif)
+![Continuous gameplay rotating a courtyard, selecting an armor stand in 3D and saving its new name](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl/en.gif)
 
-#### Narrated walkthrough
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl/en.srt)
 
-https://github.com/user-attachments/assets/74912d45-3422-4efa-942e-dcf60731ad49
 
 Use `/kt structure wand` to get the **Structure Controller** and mark the A and B corners of a build. Open the editor with `/kt structure`. Both commands require permission level 2. The outline previews the next click in the active mode, including the target selected with **Shift**. Cut-out boxes have separate outlines. The panel shows the current mode, dimensions, tier, and cut-out count.
 

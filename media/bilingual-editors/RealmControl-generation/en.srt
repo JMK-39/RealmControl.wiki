@@ -1,0 +1,11 @@
+1
+00:00:00,332 --> 00:00:03,402
+Open the generation rules for the published courtyard.
+
+2
+00:00:05,101 --> 00:00:07,601
+This example generates only in plains.
+
+3
+00:00:07,784 --> 00:00:11,144
+There it is, in a freshly generated plains chunk.

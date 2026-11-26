@@ -1,0 +1,19 @@
+1
+00:00:00,514 --> 00:00:05,694
+With the Structure Controller in hand, press K to open the courtyard draft.
+
+2
+00:00:06,789 --> 00:00:10,929
+Drag to orbit the model, then scroll to zoom in.
+
+3
+00:00:15,723 --> 00:00:18,833
+Click the armor stand in the model to open its properties.
+
+4
+00:00:18,928 --> 00:00:22,048
+Enter a new name for the armor stand.
+
+5
+00:00:23,149 --> 00:00:25,859
+Save to store that name in the draft.
