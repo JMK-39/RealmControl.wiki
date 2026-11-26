@@ -19,6 +19,12 @@ Placement settings belong to a **shared StructureSet**. Editing or restoring the
 
 ## Preview and edit a draft
 
+**In-game demo**
+
+Mark your build with the Structure Controller, then open its draft with `/kt structure`. Double-click an entity in the 3D preview to open its inspector. Use **Test Place** to check the draft in the world before publishing.
+
+![Captured steps for marking a build, opening its 3D draft, and inspecting an entity](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/showcase-20261126/en/realm-structure-editor.gif)
+
 Use `/kt structure wand` to get the **Structure Controller** and mark the A and B corners of a build. Open the editor with `/kt structure`. Both commands require permission level 2. The outline previews the next click in the active mode, including the target selected with **Shift**. Cut-out boxes have separate outlines. The panel shows the current mode, dimensions, tier, and cut-out count.
 
 Choose **New from region** in the structure editor to review the selection and scan it into a draft. The draft list shows each draft's thumbnail, tier, and status. The selected draft shows a preview and controls for **Settings**, **Cut-outs**, **3D Edit**, and **Generation**.
