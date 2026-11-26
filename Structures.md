@@ -19,6 +19,8 @@ Placement settings belong to a **shared StructureSet**. Editing or restoring the
 
 ## Preview and edit a draft
 
+For capture limits, publication, and how to inspect a mega structure in new terrain, see the [structure editor guide](Structure-Editor).
+
 ### See a published courtyard generate in fresh terrain
 
 Open the generation rules for a published structure and check which biomes can generate it. This courtyard measures 23 × 8 × 19 blocks. In a fresh Overworld, Minecraft’s terrain generator produced it in a plains biome under those rules.
