@@ -27,4 +27,10 @@ RealmControl 26.11.26 extends the mega footprint limit to **4,096 × 4,096 block
 4. Choose the **KineticCore data pack realmcontrol** publishing target and click **Publish**. Single-player worlds can use **Publish & Rejoin**. Restart a dedicated server after publishing so it loads the data pack. Update both mods together on the host and connecting clients. Use KineticCore 26.11.24 or newer on Forge 1.20.1 and 26.11.26 or newer on both NeoForge builds.
 5. Explore new chunks in an eligible biome or use `/locate structure <structure_id>`. Minecraft places the structure as its chunks generate. Areas outside your loaded chunks can fill in later as you approach them. Existing chunks keep the terrain they already generated.
 
+## Generation time in a test world
+
+A 4,096 × 4,096 build can start appearing while most of its footprint is still unexplored. In one test on normal Overworld terrain, a player on NeoForge 1.21.1 flew 1,024 blocks at 32 blocks per second with a view distance of eight chunks. Across 655 server tick intervals, 95% lasted at most 51.3 ms. The longest lasted 1.01 seconds.
+
+In a separate Forge 1.20.1 stress test, the generation queue processed all 65,792 chunks touched by the rotated build in **14 minutes 6 seconds**. After shutdown, every target chunk was present and fully generated. Both tests used 260 occupied 32 × 32 template tiles out of 16,384 possible positions. Dense builds, other mods, and concurrent server work can change the timings.
+
 [World-generation settings and the video walkthrough](Structures) · [Installation and access](Installation)
