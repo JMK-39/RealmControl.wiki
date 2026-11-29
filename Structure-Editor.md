@@ -19,7 +19,31 @@ Open the courtyard draft, click a stone brick in the 3D view and replace it with
 [Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-direct-edit/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/RealmControl/media/bilingual-editors/RealmControl-direct-edit/en.srt)
 
 
-## Place the building now
+## Editor updates in 26.11.27
+
+The following features are available in source builds of RealmControl 26.11.27. Use the matching KineticCore build. [Install and access](Installation)
+
+### Return to the same preview
+
+In 26.11.27, you can zoom in, turn the building, pan to the part you are editing and open a detail page. Returning brings you back to the same structure and camera. The library remembers its search, list position and sampled layout. The draft editor remembers the draft and its list position. The 3D editor also remembers the marker filter, search, current marker, multi-selection and detail window. This navigation state lasts for the current world session.
+
+The arrows move the camera across the building. Press Right to see more of the right side. Hold Shift for a larger step. Right-drag moves the model with the pointer. Click the preview or leave other controls unfocused to pan. Text fields keep their usual cursor keys.
+
+### Give a container custom random rewards
+
+1. Open a draft in the 3D editor and select its chest. For several chests that should use the same table, Ctrl-click their markers. Choose the loot-table mode, then the new-table button.
+2. Enter an unused table ID such as `example:chests/workshop`. Choose **Custom random rewards**, open **Edit rewards**, and use **Add item…** to select each reward visually.
+3. Set the number of rolls per container. For each item set its weight and its minimum and maximum quantity. For example, with one roll, iron at weight 3 and emeralds at weight 1, each unopened chest has a 75% chance to roll iron and a 25% chance to roll emeralds. The chosen item's quantity is drawn separately.
+4. Apply the reward list, save the table, and wait for the server's confirmation. The editor then assigns the new table to the selected containers. Save the container changes in the 3D editor.
+5. Reload the world's data packs or reopen the world. Place a fresh copy of the draft and open its chest to see the roll. An already opened chest keeps the inventory it generated earlier.
+
+Select **Edit table** on a table created with custom random rewards to adjust its entries. If another editor has changed the same table, reload the current rules before saving your changes.
+
+### Preview the building in the world
+
+Choose **Generate in world** on a draft or in the structure library. The preview opens at the face you aim at. Hold the Structure Controller to move it. Right-click to pin it, then walk around the site. Right-click again to resume aiming. Ctrl + wheel moves the pinned anchor one block along the nearest axis to your line of sight. Hold Sneak (Shift by default) for 16 blocks, or look up to adjust height. Sneak + right-click opens the confirmation with both corners. Left-click cancels. The editor key (K by default) lets you enter the minimum corner, pick selection corner A or use the capture location. Choose **Preview at coordinates** to check the site. Only confirming placement changes the world. Large drafts place in batches. Stopping an active placement leaves the completed part in place.
+
+## Place the building in 26.11.26
 
 Choose **Generate in world** on the draft or in the structure library. Enter the minimum X, Y and Z corner or use the aimed face, selection corner A, or original capture position in the same world and dimension. Check the two corners in the confirmation. Placement can replace blocks and containers at the destination. The server places large drafts in batches and reports progress in the draft list. Stopping leaves the completed part in place. For a temporary check on a small or medium draft, **Test Place** also provides **Undo Test**.
 
